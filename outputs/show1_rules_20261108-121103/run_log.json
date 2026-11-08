@@ -1,0 +1,56 @@
+{
+ "show": "show1",
+ "model": "rules-baseline",
+ "episodes": 5,
+ "seconds": 0.1,
+ "proposed": 9,
+ "valid": 9,
+ "failed_checks": 0,
+ "duplicates_dropped": 0,
+ "ranked": 9,
+ "llm_stats": {},
+ "step_log": [],
+ "effort_and_cost": {
+  "show_runtime_min": 10.9,
+  "manual_editor_min": 22,
+  "tokens_in_per_episode": 0,
+  "tokens_out_per_episode": 0,
+  "tool_review_min": 10,
+  "tokens_in": 0,
+  "tokens_out": 0,
+  "tokens_measured": false,
+  "cost_usd": 0.0
+ },
+ "launch_batch": [
+  "P005",
+  "P007",
+  "P001",
+  "P003",
+  "P009"
+ ],
+ "auto_trimmed": 0,
+ "keyword_fallbacks": 0,
+ "business_config": {
+  "weights": {
+   "thumb_stop": 0.35,
+   "need_to_continue": 0.35,
+   "standalone": 0.15,
+   "funnel_fit": 0.15
+  },
+  "free_episodes": 10,
+  "spoiler_penalty": {
+   "low": 0.0,
+   "medium": 0.5,
+   "high": 1.5
+  },
+  "resolved_penalty": 2.0,
+  "skip_penalty": 1.0,
+  "launch_batch_size": 6,
+  "max_per_angle": 2,
+  "max_per_episode": 1,
+  "manual_minutes_per_runtime_minute": 2.0,
+  "review_minutes_per_promo": 2.0,
+  "price_in_per_m": 0.0,
+  "price_out_per_m": 0.0
+ }
+}
